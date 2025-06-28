@@ -73,7 +73,7 @@ Return current path open in the file explorer
 Detects when a key is pressed. Special characters include:  
 `Return`, `Up`, `Control-Left`, `Alt-$`, etc.
 
-📦 Plugin Metadata (Optional)
+📦 Plugin Metadata
 -----------------------------
 
 Add a `plugin_info` block to declare plugin details:
